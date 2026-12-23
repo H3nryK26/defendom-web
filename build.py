@@ -20,7 +20,7 @@ footer{margin-top:32px;color:var(--soft);font-size:13px}"""
 MAIL = "support@lentecraft.com"
 DATE_KO, DATE_EN = "2026년 12월 23일", "December 23, 2026"
 # 문의 메일을 최종 보관하는 받은편지함 업체. 정해지면 ("Google LLC", "미국", "United States")처럼 채운다 (개인정보 보호법 제28조의8: 이전받는 자의 이름 · 국가를 공개)
-INBOX = None
+INBOX = ("Google LLC", "미국, policies.google.com/privacy", "United States")
 
 
 def page(lang, title, nav, body):
@@ -59,10 +59,10 @@ FONTS_KO = '글꼴 Noto Sans KR (Copyright 2014-2021 Adobe)과 주아 Jua (Copyr
 FONTS_EN = 'Noto Sans KR (Copyright 2014-2021 Adobe) and Jua (Copyright 2018 The BM JUA Project Authors) are used under the <a href="https://openfontlicense.org">SIL Open Font License 1.1</a>. Music and sound effects are synthesized in the game\'s code.'
 if INBOX:
     INBOX_KO = f"<li>{INBOX[0]} ({INBOX[1]}): 메일 보관 · 이메일 주소, 메일 내용, 첨부 파일 · 메일을 받을 때 인터넷으로 전송 · 4번의 보유 기간 동안</li>"
-    INBOX_EN = f" and are stored by {INBOX[0]} ({INBOX[2]})"
+    INBOX_EN = f", and are stored by {INBOX[0]} ({INBOX[2]})"
 else:
     INBOX_KO = "<li>운영자가 쓰는 메일 서비스 업체: 메일 보관 · 이메일 주소, 메일 내용, 첨부 파일 · 메일을 받을 때 인터넷으로 전송 · 4번의 보유 기간 동안</li>"
-    INBOX_EN = " and are stored by the email service provider we use for our inbox"
+    INBOX_EN = ", and are stored by the email service provider we use for our inbox"
 
 index_ko = page("ko", "디펜덤 · 지원", NAV_KO + '<a href="index-en.html">English</a>', "\n".join([
     "<h1>디펜덤 지원</h1>",
