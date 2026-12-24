@@ -18,7 +18,7 @@ a{color:var(--link)}
 footer{margin-top:32px;color:var(--soft);font-size:13px}"""
 
 MAIL = "support@lentecraft.com"
-DATE_KO, DATE_EN = "2026년 12월 23일", "December 23, 2026"          # 이용 안내 시행일
+DATE_KO, DATE_EN = "2026년 12월 24일", "December 24, 2026"          # 이용 안내 시행일
 PRIV_KO, PRIV_EN = "2026년 12월 24일", "December 24, 2026"          # 개인정보 처리방침 시행일
 # 문의 메일을 최종 보관하는 받은편지함 업체. 정해지면 ("Google LLC", "미국", "United States")처럼 채운다 (개인정보 보호법 제28조의8: 이전받는 자의 이름 · 국가를 공개)
 INBOX = ("Google LLC", "미국, policies.google.com/privacy", "United States")
@@ -151,16 +151,19 @@ privacy_en = page("en", "Privacy Policy · Defendom", NAV_EN + '<a href="privacy
 
 STDEULA = '<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 표준 사용권 계약(Licensed Application End User License Agreement)</a>'
 STDEULA_EN = '<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>'
+PLAY_KO = '<a href="https://play.google.com/intl/ko_kr/about/play-terms/index.html">Google Play 서비스 약관</a>'
+PLAY_EN = '<a href="https://play.google.com/intl/en_us/about/play-terms/index.html">Google Play Terms of Service</a>'
+
 terms_ko = page("ko", "이용 안내 · 디펜덤", NAV_KO + '<a href="terms-en.html">English</a>', "\n".join([
     "<h1>디펜덤 이용 안내</h1>",
     f'<p class="updated">시행일: {DATE_KO}</p>',
-    sec("1. 사용권 계약", f"디펜덤에는 {STDEULA}이 적용돼요. 이 페이지는 그 계약을 바꾸지 않고, 게임을 즐길 때 알아 두실 점을 안내해요."),
+    sec("1. 사용권 계약", f"App Store에서 받은 디펜덤에는 {STDEULA}이 적용돼요. Google Play에서 받은 디펜덤에는 이 계약이 적용되지 않고, {PLAY_KO}에 따라 개인적이고 비상업적인 용도로 이용할 수 있어요. 이 페이지는 그 계약과 약관을 바꾸지 않고, 게임을 즐길 때 알아 두실 점을 안내해요."),
     sec("2. 학습용 가상 이야기", "게임 이야기 속 회사, 사이트, 인물, 사건은 모두 학습을 위해 지어낸 것이에요. 레슨에서는 널리 알려진 실제 보안 사고와 취약점(예: 스턱스넷, 미라이 봇넷, Log4Shell)을 설명하기도 해요. 수상한 메일 · 문자 · 주소를 알아보는 연습에는 진짜처럼 보이게 지어낸 주소와 번호가 나오고, 사칭 수법을 보여 주려고 실제 서비스 이름을 흉내 낸 것도 있어요. 실제 회사나 번호의 주인과는 관련이 없으니 접속하거나 연락하지 마세요. '화이트해커' 의뢰는 허락받은 범위 안에서만 점검하고 찾은 문제를 알리는 원칙을 배우는 모드이고, 의뢰에 나오는 사이트는 예시용으로 남겨 둔 .example 주소만 써요. 허락받지 않은 시스템에 접근하거나 점검하는 일은 법으로 처벌받을 수 있으니 실제 시스템에 따라 하지 마세요."),
     sec("3. 정보의 성격", "게임 속 보안 지식은 일반적인 학습을 위한 것이며, 실제 사고 대응이나 법률 상담을 대신하지 않아요. 해킹 피해는 한국인터넷진흥원(118)에, 금전 피해나 협박은 경찰(112)에 알리세요."),
     sec("4. 이름과 상표", "게임과 설명에 나오는 자격증 · 제품 · 회사 이름(예: ISC2 CC, CISSP, CompTIA Security+, AWS, Azure, OWASP, 정보보안기사)은 설명을 위해 쓴 것이며, 각 이름의 권리는 그 주인에게 있어요. MITRE ATT&amp;CK®와 ATT&amp;CK®는 The MITRE Corporation의 등록 상표예요. 디펜덤은 이 기관 · 회사들과 제휴하거나 후원을 받지 않아요."),
-    sec("5. 게임 기록", "기록은 이용자의 아이폰이나 iPad 안에 저장되고, 그 기기의 iCloud 백업이나 컴퓨터 백업에 함께 담겨요. 백업 없이 앱을 지우거나 기기를 잃어버리면 되살릴 수 없어요."),
-    sec("6. 업데이트", "새 장과 기능은 App Store 업데이트로 추가돼요. 바뀌는 내용은 업데이트 설명으로 알려 드려요."),
-    sec("7. 책임", "표준 사용권 계약의 보증 · 책임 조항은 관련 법령이 허용하는 범위에서 적용돼요. 운영자의 고의 또는 중대한 과실로 생긴 손해와 법령상 제한할 수 없는 책임은 제한하지 않아요."),
+    sec("5. 게임 기록", "기록은 이용자의 기기 안에 저장돼요. 아이폰 · iPad에서는 그 기기의 iCloud 백업이나 컴퓨터 백업에 함께 담겨요. Android에서는 기기의 백업 기능을 켜 두었으면 이용자의 Google 계정에 백업될 수 있어요. 아이폰 · iPad와 Android 기기 사이에서는 기록이 이어지지 않아요. 백업 없이 앱을 지우거나 기기를 잃어버리면 되살릴 수 없어요."),
+    sec("6. 업데이트", "새 장과 기능은 앱을 받은 스토어(App Store 또는 Google Play)의 업데이트로 추가돼요. 바뀌는 내용은 업데이트 설명으로 알려 드려요."),
+    sec("7. 책임", "App Store에서 받은 디펜덤에는 표준 사용권 계약의 보증 · 책임 조항이 관련 법령이 허용하는 범위에서 적용돼요. Google Play에서 받은 디펜덤의 보증과 책임은 관련 법령에 따라요. 운영자의 고의 또는 중대한 과실로 생긴 손해와 법령상 제한할 수 없는 책임은 제한하지 않아요."),
     sec("8. 글꼴과 소리", FONTS_KO),
     sec("9. 문의", M),
 ]))
@@ -168,13 +171,13 @@ terms_ko = page("ko", "이용 안내 · 디펜덤", NAV_KO + '<a href="terms-en.
 terms_en = page("en", "Terms of Use · Defendom", NAV_EN + '<a href="terms.html">한국어</a>', "\n".join([
     "<h1>Defendom Terms of Use</h1>",
     f'<p class="updated">Effective date: {DATE_EN}</p>',
-    sec("1. License agreement", f"Defendom is licensed to you under Apple's standard {STDEULA_EN}. This page does not change that agreement; it explains a few things to know when playing."),
+    sec("1. License agreement", f"Defendom downloaded from the App Store is licensed to you under Apple's standard {STDEULA_EN}. That agreement does not apply to Defendom downloaded from Google Play, which you may use for personal, non-commercial purposes under the {PLAY_EN}. This page does not change that agreement or those terms; it explains a few things to know when playing."),
     sec("2. Fictional, for learning", "The companies, websites, characters, and events in the game's story are fictional and made for learning. Lessons also explain well-known real incidents and vulnerabilities, such as Stuxnet, the Mirai botnet, and Log4Shell. Exercises on spotting suspicious emails, texts, and links use made-up addresses and phone numbers that look real, and some imitate the names of real services to show how impersonation works. They have no connection to any real company or number, so do not visit or contact them. The 'White Hat' jobs teach the principle of testing only within the permission you were given and reporting what you find, and the sites in those jobs use only the reserved .example domain. Accessing or testing systems without permission can be a crime, so don't try what you see on real systems."),
     sec("3. Not professional advice", "Security information in the game is general learning material and is not a substitute for professional incident response or legal advice. If you are a victim of hacking or fraud, contact your local authorities (in the US, reportfraud.ftc.gov or ic3.gov; in Korea, 118 or 112)."),
     sec("4. Names and trademarks", "Certification, product, and company names that appear in the game or its description (for example ISC2 CC, CISSP, CompTIA Security+, AWS, Azure, and OWASP) are used for reference only and belong to their owners. MITRE ATT&amp;CK® and ATT&amp;CK® are registered trademarks of The MITRE Corporation. Defendom is not affiliated with, sponsored by, or endorsed by them."),
-    sec("5. Your progress", "Progress is stored on your iPhone or iPad and is included in that device's iCloud or computer backups. If you delete the app or lose your device without a backup, progress cannot be restored."),
-    sec("6. Updates", "New chapters and features arrive through App Store updates, described in the release notes."),
-    sec("7. Liability", "The warranty and liability terms of the standard license agreement apply to the extent permitted by law. Nothing here limits liability that cannot be limited by law, including for intentional misconduct or gross negligence."),
+    sec("5. Your progress", "Progress is stored on your device. On iPhone and iPad, it is included in that device's iCloud or computer backups. On Android, it may be backed up to your Google Account if your device's backup feature is on. Progress does not carry over between iPhone or iPad and Android devices. If you delete the app or lose your device without a backup, progress cannot be restored."),
+    sec("6. Updates", "New chapters and features arrive through updates in the store you got the app from (the App Store or Google Play), described in the release notes."),
+    sec("7. Liability", "For Defendom downloaded from the App Store, the warranty and liability terms of the standard license agreement apply to the extent permitted by law. For Defendom downloaded from Google Play, warranty and liability follow applicable law. Nothing here limits liability that cannot be limited by law, including for intentional misconduct or gross negligence."),
     sec("8. Fonts and sound", FONTS_EN),
     sec("9. Contact", M),
 ]))
